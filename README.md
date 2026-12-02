@@ -37,6 +37,7 @@
 | Resource | Link |
 |---|---|
 | **Company Website** | https://vrakon-technologies.web.app |
+| **Focera** | https://thefocera.co.in/ |
 | **ROKUV Control Plane** | https://rokuv-cp.web.app |
 | **ROKUV GitHub App** | https://github.com/apps/rokuv-control-plane |
 | **ROKUV Docs & Issues** | https://github.com/vrakontechnologies/ROKUV-Control-Plane |
